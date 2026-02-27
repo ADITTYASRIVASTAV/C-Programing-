@@ -1,0 +1,15 @@
+#include<iostream>
+using namespace std;
+int main(){
+    int i=1;
+    int n;
+    cout<<"enter the number..";
+    cin>>n;
+    while(i*i<=n)
+    
+        i++;
+        
+        cout<<i-1;
+    
+
+}
